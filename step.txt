@@ -1,0 +1,11 @@
+install python
+install python extention in vs CODE
+install uv 
+set path uv
+
+uv init
+uv add openai
+uv add chainlit
+
+API_KEY
+CODE = gemeni openai compatible
